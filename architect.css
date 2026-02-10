@@ -11,14 +11,21 @@
 
 .background-header {
   background-color: rgba(255, 144, 14, 0.1);
-
 }
-.navbar , .banner , .team-container {
-    max-width: 1440px;
-margin: 0px auto;
-  
+.navbar,
+.banner,
+.team-container,
+.experience-container,
+.fact-container,
+.fact-section,
+.our-sponsor,
+footer {
+  max-width: 1440px;
+  margin: 0px auto;
 }
-.banner-content {text-align: center;}
+.banner-content {
+  text-align: center;
+}
 
 .navbar h3 {
   font-size: 45px;
@@ -31,24 +38,23 @@ margin: 0px auto;
   align-items: center;
 }
 .menu {
- 
   list-style-type: none;
 }
- 
+
 .menu li a {
   text-decoration: none;
   font-size: 18px;
-  color:  #424242;;
+  color: #424242;
   font-weight: 500;
-   margin-right: 30px;
+  margin-right: 30px;
 }
 
 .banner-content h1 {
   font-size: 64px;
   font-weight: 700;
   color: #131313;
- 
-margin: 0 auto;
+
+  margin: 0 auto;
 }
 .banner-content p {
   font-size: 16px;
@@ -56,53 +62,187 @@ margin: 0 auto;
   line-height: 26px;
   max-width: 700px;
   margin: 0px auto;
-
 }
 
- .button{
-  
-   background-color: #FF900E;
-   border: none;
-   border-radius: 8px;
-   color: #FFFFFF;
-   font-size: 20px;
-   font-weight: 600;
- padding: 20px 25px;
- margin: 30px auto;
-
-
+.button {
+  background-color: #ff900e;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 20px 25px;
+  margin: 30px auto;
 }
 .banner-img {
-    margin: 50px auto 40px auto;
+  width: 100%;
+  margin: 50px auto 40px auto;
 }
-.team-container{
-    align-items: center;
-}
-
-}
-.team-img-container{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
-} 
-.features{
-    max-width: 550px;
-    margin-left: 60px;
-}
-.section-title{
-    font-size: 45px;
-    font-weight: 700;
-    color: #131313;
-    margin-bottom: 19px;
+.team-container {
+  align-items: center;
 }
 
-    .grey-text{
-        font-weight: 500;
-        color: #727272;
-    }
+.team-img-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.features {
+  max-width: 550px;
 
-    .highlight-text{
-        color: #FF900E;
-    }
- 
+  margin-right: 140px;
+}
+.section-title {
+  font-size: 45px;
+  font-weight: 700;
+  color: #131313;
+  margin-bottom: 19px;
+}
 
+.grey-text {
+  font-weight: 500;
+  color: #727272;
+}
+
+.highlight-text {
+  color: #ff900e;
+}
+
+.team-container {
+  gap: 140px;
+}
+
+.experience-container {
+  justify-content: space-between;
+
+  margin-top: 130px;
+  margin-bottom: 100px;
+}
+#feature-section-title {
+  border-left: 6px solid #ff900e;
+  padding-left: 20px;
+}
+.section-title {
+  font-size: 45px;
+  font-weight: 700;
+  color: #131313;
+}
+.features h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #131313;
+}
+.features p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #727272;
+  line-height: 26px;
+  padding: 0 auto 30px;
+}
+
+.cards {
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.06);
+  background-color: #ffffff;
+  width: 586px;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+.section-title {
+  font-size: 45px;
+  font-weight: 700;
+  color: #131313;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+#experience-badge {
+  padding: 45px 42px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-left: -100px;
+  margin-top: -100px;
+}
+#experience-year {
+  font-size: 4rem;
+  font-weight: 700;
+}
+.experience-img {
+  width: 100%;
+}
+.fact-section h3 {
+  font-size: 45px;
+  font-weight: 700;
+  color: #131313;
+  margin-bottom: 24px;
+}
+.fact-section p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #727272;
+  line-height: 26px;
+  margin-bottom: 100px;
+}
+
+.fact-container {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 180px;
+}
+.fact-card {
+  border: #ff900e 1px solid;
+  border-radius: 8px;
+  width: 241px;
+}
+.fact-card img {
+  margin: 45px 98px 10px 98px;
+}
+.fact-card h2 {
+  font-size: 45px;
+  font-weight: 600;
+  color: #424242;
+  text-align: center;
+}
+.fact-card p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #727272;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.our-sponsor h3 {
+  font-size: 45px;
+  font-weight: 700;
+  color: #131313;
+  text-align: center;
+  margin-bottom: 24px;
+}
+.our-sponsor p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #727272;
+  line-height: 26px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+.sponsor-logo {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 130px;
+}
+footer {
+  background-color: #fff4e7;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  margin-bottom: 216px;
+}
+footer p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #424242;
+
+  text-align: center;
+  padding: 40px 0px;
+}
