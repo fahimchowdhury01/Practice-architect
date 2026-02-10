@@ -1,0 +1,108 @@
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+/*Shared styles*/
+.display-flex {
+  display: flex;
+}
+
+.background-header {
+  background-color: rgba(255, 144, 14, 0.1);
+
+}
+.navbar , .banner , .team-container {
+    max-width: 1440px;
+margin: 0px auto;
+  
+}
+.banner-content {text-align: center;}
+
+.navbar h3 {
+  font-size: 45px;
+  font-weight: 700;
+  color: #131313;
+}
+
+.navbar {
+  justify-content: space-between;
+  align-items: center;
+}
+.menu {
+ 
+  list-style-type: none;
+}
+ 
+.menu li a {
+  text-decoration: none;
+  font-size: 18px;
+  color:  #424242;;
+  font-weight: 500;
+   margin-right: 30px;
+}
+
+.banner-content h1 {
+  font-size: 64px;
+  font-weight: 700;
+  color: #131313;
+ 
+margin: 0 auto;
+}
+.banner-content p {
+  font-size: 16px;
+  color: #727272;
+  line-height: 26px;
+  max-width: 700px;
+  margin: 0px auto;
+
+}
+
+ .button{
+  
+   background-color: #FF900E;
+   border: none;
+   border-radius: 8px;
+   color: #FFFFFF;
+   font-size: 20px;
+   font-weight: 600;
+ padding: 20px 25px;
+ margin: 30px auto;
+
+
+}
+.banner-img {
+    margin: 50px auto 40px auto;
+}
+.team-container{
+    align-items: center;
+}
+
+}
+.team-img-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+} 
+.features{
+    max-width: 550px;
+    margin-left: 60px;
+}
+.section-title{
+    font-size: 45px;
+    font-weight: 700;
+    color: #131313;
+    margin-bottom: 19px;
+}
+
+    .grey-text{
+        font-weight: 500;
+        color: #727272;
+    }
+
+    .highlight-text{
+        color: #FF900E;
+    }
+ 
+
